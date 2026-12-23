@@ -1,0 +1,638 @@
+{
+  "profile": {
+    "login": "diego3g",
+    "avatar_url": "https://avatars.githubusercontent.com/u/2254731?v=4",
+    "name": "Diego Fernandes",
+    "bio": "coding...",
+    "location": "Brazil",
+    "created_at": "2012-08-31T11:46:00Z",
+    "followers": 32770,
+    "public_repos": 78
+  },
+  "repos": [
+    {
+      "name": "05-design-system",
+      "description": "Design system construído no Ignite",
+      "language": "TypeScript",
+      "stargazers_count": 35,
+      "forks_count": 4,
+      "pushed_at": "2023-02-16T12:49:00Z"
+    },
+    {
+      "name": "ai-tools",
+      "description": "ai-tools",
+      "language": "TypeScript",
+      "stargazers_count": 123,
+      "forks_count": 32,
+      "pushed_at": "2023-05-12T14:08:53Z"
+    },
+    {
+      "name": "app-playground",
+      "description": "https://app-dir.vercel.app/",
+      "language": null,
+      "stargazers_count": 4,
+      "forks_count": 1,
+      "pushed_at": "2023-02-07T13:17:42Z"
+    },
+    {
+      "name": "blog-graphql-prisma",
+      "description": "Back-end de um blog utilizando Node/GraphQL/Prisma.",
+      "language": "TypeScript",
+      "stargazers_count": 32,
+      "forks_count": 2,
+      "pushed_at": "2018-09-13T22:21:06Z"
+    },
+    {
+      "name": "blog-next-mdx-template",
+      "description": "A Next.js blog template with MDX, Syntax Highlight (Shiki), Remark and Rehype",
+      "language": "TypeScript",
+      "stargazers_count": 43,
+      "forks_count": 2,
+      "pushed_at": "2024-11-21T20:50:57Z"
+    },
+    {
+      "name": "context-example",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 16,
+      "forks_count": 1,
+      "pushed_at": "2022-01-28T15:30:03Z"
+    },
+    {
+      "name": "craft",
+      "description": "Design skills for AI agents: /craft-setup writes your design brief, /craft designs screens with every state from your design system and reviews them. Works with Paper, pen.dev, Figma or HTML.",
+      "language": "JavaScript",
+      "stargazers_count": 595,
+      "forks_count": 32,
+      "pushed_at": "2026-11-23T18:07:48Z"
+    },
+    {
+      "name": "cranetlify",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 3,
+      "forks_count": 0,
+      "pushed_at": "2021-05-26T18:15:35Z"
+    },
+    {
+      "name": "customer-portal2",
+      "description": null,
+      "language": null,
+      "stargazers_count": 4,
+      "forks_count": 1,
+      "pushed_at": "2024-05-22T19:48:13Z"
+    },
+    {
+      "name": "design-skills",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 11,
+      "forks_count": 2,
+      "pushed_at": "2026-11-15T17:38:01Z"
+    },
+    {
+      "name": "diego3g",
+      "description": null,
+      "language": null,
+      "stargazers_count": 156,
+      "forks_count": 343,
+      "pushed_at": "2026-04-08T16:36:26Z"
+    },
+    {
+      "name": "dokr",
+      "description": "Fala galera da live de React",
+      "language": "JavaScript",
+      "stargazers_count": 22,
+      "forks_count": 6,
+      "pushed_at": "2020-05-08T18:10:34Z"
+    },
+    {
+      "name": "electron-typescript-react",
+      "description": ":electron: An Electron boilerplate including TypeScript, React, Jest and ESLint.",
+      "language": "JavaScript",
+      "stargazers_count": 1423,
+      "forks_count": 281,
+      "pushed_at": "2023-01-07T19:35:22Z"
+    },
+    {
+      "name": "expo-pomodoro-app",
+      "description": "⏰ App de Pomodoro construído durante o Meetup Frontend SP",
+      "language": "JavaScript",
+      "stargazers_count": 135,
+      "forks_count": 19,
+      "pushed_at": "2022-12-06T18:11:08Z"
+    },
+    {
+      "name": "faladev",
+      "description": "Meu site pessoal onde deixo todas minhas configurações atuais como do Visual Studio Code, Fish e informações sobre meu setup.",
+      "language": "TypeScript",
+      "stargazers_count": 253,
+      "forks_count": 35,
+      "pushed_at": "2023-03-12T04:26:17Z"
+    },
+    {
+      "name": "figma-jam-ui-react",
+      "description": "Cloning the Figma Jam UI with React",
+      "language": "TypeScript",
+      "stargazers_count": 27,
+      "forks_count": 10,
+      "pushed_at": "2023-01-18T14:14:44Z"
+    },
+    {
+      "name": "flash",
+      "description": null,
+      "language": null,
+      "stargazers_count": 2,
+      "forks_count": 0,
+      "pushed_at": "2023-12-07T03:12:21Z"
+    },
+    {
+      "name": "flowly",
+      "description": "Flowly helps you document your event driven architecture across your team.",
+      "language": "TypeScript",
+      "stargazers_count": 216,
+      "forks_count": 30,
+      "pushed_at": "2023-09-24T18:34:48Z"
+    },
+    {
+      "name": "fronteditorv2",
+      "description": "Check it out!",
+      "language": null,
+      "stargazers_count": 3,
+      "forks_count": 0,
+      "pushed_at": "2022-05-23T20:10:29Z"
+    },
+    {
+      "name": "gcloud-node-video-transcoding",
+      "description": "📹🔥 Transcode Google Cloud Storage video files with Node.js and FFmpeg",
+      "language": "TypeScript",
+      "stargazers_count": 119,
+      "forks_count": 35,
+      "pushed_at": "2023-01-24T01:02:07Z"
+    },
+    {
+      "name": "graphql-nexus-example",
+      "description": "Sample API developed with GraphQL Nexus, TypeScript and Prisma",
+      "language": "TypeScript",
+      "stargazers_count": 25,
+      "forks_count": 3,
+      "pushed_at": "2019-04-11T01:20:26Z"
+    },
+    {
+      "name": "ignite-lab-react",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 60,
+      "forks_count": 8,
+      "pushed_at": "2022-06-24T16:18:01Z"
+    },
+    {
+      "name": "ignite-nitro-design",
+      "description": "nitro2",
+      "language": "TypeScript",
+      "stargazers_count": 55,
+      "forks_count": 6,
+      "pushed_at": "2023-04-27T23:14:28Z"
+    },
+    {
+      "name": "jamstack-next-graphcms",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 46,
+      "forks_count": 9,
+      "pushed_at": "2022-02-15T23:10:50Z"
+    },
+    {
+      "name": "jivia",
+      "description": "2D RPG Game with React + Electron",
+      "language": "JavaScript",
+      "stargazers_count": 23,
+      "forks_count": 3,
+      "pushed_at": "2017-06-23T02:01:30Z"
+    },
+    {
+      "name": "jivia-godot",
+      "description": "An Action RPG created to learn Game Development.",
+      "language": "GDScript",
+      "stargazers_count": 49,
+      "forks_count": 0,
+      "pushed_at": "2022-04-18T03:12:50Z"
+    },
+    {
+      "name": "keycloak-nextjs-example",
+      "description": "Example Next.js project with Keycloak authentication (SSR & Refresh Token)",
+      "language": "TypeScript",
+      "stargazers_count": 40,
+      "forks_count": 3,
+      "pushed_at": "2022-07-19T20:17:35Z"
+    },
+    {
+      "name": "large-json-node-stream-process",
+      "description": "Process large JSON inputs with Streams in Node.js",
+      "language": "TypeScript",
+      "stargazers_count": 90,
+      "forks_count": 12,
+      "pushed_at": "2024-07-05T20:52:59Z"
+    },
+    {
+      "name": "LootCouncil",
+      "description": "Standalone Loot Council Addon for WotLK 3.3.5 (Warmane Onyxia)",
+      "language": null,
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-09-16T21:59:24Z"
+    },
+    {
+      "name": "microservices-base-decode",
+      "description": "Application made for the Decode #20 (Microservices fundaments)",
+      "language": "TypeScript",
+      "stargazers_count": 188,
+      "forks_count": 101,
+      "pushed_at": "2022-03-29T17:53:47Z"
+    },
+    {
+      "name": "mini-video-me",
+      "description": "📹  A small webcam player built with html, css, javascript and electron",
+      "language": null,
+      "stargazers_count": 17,
+      "forks_count": 5,
+      "pushed_at": "2023-06-15T20:41:06Z"
+    },
+    {
+      "name": "mux-batch-import",
+      "description": "Import a list of videos to Mux with ease 📹🔥",
+      "language": "TypeScript",
+      "stargazers_count": 162,
+      "forks_count": 46,
+      "pushed_at": "2021-08-10T03:48:50Z"
+    },
+    {
+      "name": "nest-sls-starter",
+      "description": "A simple NestJS Serverless starter",
+      "language": null,
+      "stargazers_count": 16,
+      "forks_count": 0,
+      "pushed_at": "2022-03-26T20:53:07Z"
+    },
+    {
+      "name": "next-and-cra-serverless",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 31,
+      "forks_count": 1,
+      "pushed_at": "2021-09-14T23:56:17Z"
+    },
+    {
+      "name": "next-aws",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 62,
+      "forks_count": 7,
+      "pushed_at": "2021-03-31T21:02:09Z"
+    },
+    {
+      "name": "next-basics",
+      "description": "Created with StackBlitz ⚡️",
+      "language": "TypeScript",
+      "stargazers_count": 26,
+      "forks_count": 4,
+      "pushed_at": "2022-02-18T04:36:37Z"
+    },
+    {
+      "name": "next-graphql-codegen",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 11,
+      "forks_count": 2,
+      "pushed_at": "2022-10-07T11:45:31Z"
+    },
+    {
+      "name": "next-supabase-fullcycle",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 61,
+      "forks_count": 16,
+      "pushed_at": "2021-07-09T12:44:25Z"
+    },
+    {
+      "name": "nextjs-chakra",
+      "description": "NextJS studies with Chakra UI",
+      "language": "TypeScript",
+      "stargazers_count": 40,
+      "forks_count": 0,
+      "pushed_at": "2020-08-11T17:33:31Z"
+    },
+    {
+      "name": "nextjs-dogs",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 22,
+      "forks_count": 1,
+      "pushed_at": "2020-08-08T19:01:31Z"
+    },
+    {
+      "name": "nextvercel",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 7,
+      "forks_count": 0,
+      "pushed_at": "2021-05-26T19:45:17Z"
+    },
+    {
+      "name": "nivo",
+      "description": "Nivo helps you distributing fast and secure video content managing all the complex stuff to you.",
+      "language": "TypeScript",
+      "stargazers_count": 30,
+      "forks_count": 4,
+      "pushed_at": "2020-10-31T21:00:10Z"
+    },
+    {
+      "name": "node-arch",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 60,
+      "forks_count": 10,
+      "pushed_at": "2022-02-14T23:10:20Z"
+    },
+    {
+      "name": "node-deploy",
+      "description": "node-deploy",
+      "language": "TypeScript",
+      "stargazers_count": 17,
+      "forks_count": 4,
+      "pushed_at": "2023-03-02T14:15:43Z"
+    },
+    {
+      "name": "node-ffmpeg-hls-encryption",
+      "description": "Some tests using FFMpeg to transcode video to multiple resolutions with AES-128 encryption.",
+      "language": "TypeScript",
+      "stargazers_count": 31,
+      "forks_count": 3,
+      "pushed_at": "2020-10-21T20:49:32Z"
+    },
+    {
+      "name": "node-microservices-ddd",
+      "description": "🚢 Node.js microservice structure with DDD & Monorepo",
+      "language": "TypeScript",
+      "stargazers_count": 524,
+      "forks_count": 87,
+      "pushed_at": "2022-12-22T16:50:33Z"
+    },
+    {
+      "name": "node-prisma-twitter",
+      "description": "A Twitter clone made with Node.js, TypeScript and Prisma :heart:",
+      "language": "TypeScript",
+      "stargazers_count": 98,
+      "forks_count": 8,
+      "pushed_at": "2020-11-26T22:32:56Z"
+    },
+    {
+      "name": "node-queue-benchmarks",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 12,
+      "forks_count": 1,
+      "pushed_at": "2021-08-18T20:24:37Z"
+    },
+    {
+      "name": "performance-react",
+      "description": "⚛️ Código produzido no workshop de \"Performance com React\" para o meetup Facebook Developers Circle",
+      "language": "JavaScript",
+      "stargazers_count": 116,
+      "forks_count": 17,
+      "pushed_at": "2023-01-05T07:14:33Z"
+    },
+    {
+      "name": "project-template-next.js",
+      "description": "Next.js template for CodeSandbox Projects ",
+      "language": "TypeScript",
+      "stargazers_count": 20,
+      "forks_count": 1,
+      "pushed_at": "2022-05-10T14:31:07Z"
+    },
+    {
+      "name": "pulumi-lambda-mail-queue",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 20,
+      "forks_count": 0,
+      "pushed_at": "2022-05-30T00:39:59Z"
+    },
+    {
+      "name": "react-data-fetching",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 95,
+      "forks_count": 32,
+      "pushed_at": "2022-02-14T00:38:53Z"
+    },
+    {
+      "name": "react-example-useswr",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 61,
+      "forks_count": 7,
+      "pushed_at": "2023-01-06T04:17:54Z"
+    },
+    {
+      "name": "react-hooks-redux-example",
+      "description": "Exemplo de aplicação utilizando React Hooks no Redux",
+      "language": "HTML",
+      "stargazers_count": 132,
+      "forks_count": 28,
+      "pushed_at": "2023-01-03T23:25:13Z"
+    },
+    {
+      "name": "react-native-responsive-hooks",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 90,
+      "forks_count": 3,
+      "pushed_at": "2021-04-06T00:09:32Z"
+    },
+    {
+      "name": "react-unit-testing",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 62,
+      "forks_count": 19,
+      "pushed_at": "2022-02-17T11:32:11Z"
+    },
+    {
+      "name": "react-webpack-swc",
+      "description": "ReactJS webpack configuration example using SWC",
+      "language": "JavaScript",
+      "stargazers_count": 35,
+      "forks_count": 4,
+      "pushed_at": "2023-01-06T05:26:25Z"
+    },
+    {
+      "name": "remix-on-cloudflare-pages",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 14,
+      "forks_count": 0,
+      "pushed_at": "2021-12-18T18:57:31Z"
+    },
+    {
+      "name": "responsive-native",
+      "description": "A responsive utility toolkit for React Native 📱⚛",
+      "language": "TypeScript",
+      "stargazers_count": 368,
+      "forks_count": 24,
+      "pushed_at": "2023-03-14T17:24:41Z"
+    },
+    {
+      "name": "rocketredis",
+      "description": "A beautiful Redis GUI :fire: (under development)",
+      "language": "TypeScript",
+      "stargazers_count": 1947,
+      "forks_count": 166,
+      "pushed_at": "2026-12-19T00:07:51Z"
+    },
+    {
+      "name": "rsxp-2023",
+      "description": "Repositório contendo o código do app do RS/XP 2023",
+      "language": "TypeScript",
+      "stargazers_count": 431,
+      "forks_count": 79,
+      "pushed_at": "2023-05-27T08:35:09Z"
+    },
+    {
+      "name": "searchable-react-select",
+      "description": "A simple React searchable select using Radix UI",
+      "language": "TypeScript",
+      "stargazers_count": 23,
+      "forks_count": 1,
+      "pushed_at": "2024-10-07T12:07:25Z"
+    },
+    {
+      "name": "serverless-typescript-starter",
+      "description": "Starter pack to create serverless functions with TypeScript",
+      "language": "JavaScript",
+      "stargazers_count": 37,
+      "forks_count": 2,
+      "pushed_at": "2021-03-07T17:34:25Z"
+    },
+    {
+      "name": "setup-next-13-neon",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 10,
+      "forks_count": 1,
+      "pushed_at": "2023-07-18T23:02:08Z"
+    },
+    {
+      "name": "tars",
+      "description": "Gamification bot made with Rust (Just studying)",
+      "language": "Rust",
+      "stargazers_count": 15,
+      "forks_count": 3,
+      "pushed_at": "2019-06-25T23:01:11Z"
+    },
+    {
+      "name": "tedx-app",
+      "description": "Aplicativo do TEDx em Rio do Sul",
+      "language": "JavaScript",
+      "stargazers_count": 11,
+      "forks_count": 2,
+      "pushed_at": "2019-03-31T19:41:55Z"
+    },
+    {
+      "name": "test-figma-tokens",
+      "description": "figma-tokens",
+      "language": "JavaScript",
+      "stargazers_count": 4,
+      "forks_count": 2,
+      "pushed_at": "2023-04-13T18:15:43Z"
+    },
+    {
+      "name": "test-meilisearch",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 8,
+      "forks_count": 1,
+      "pushed_at": "2022-02-16T17:38:38Z"
+    },
+    {
+      "name": "umbriel",
+      "description": "✉️ Umbriel is a simple mailing platform built with Node.js, TypeScript & Prisma.",
+      "language": "TypeScript",
+      "stargazers_count": 532,
+      "forks_count": 70,
+      "pushed_at": "2026-12-21T22:39:11Z"
+    },
+    {
+      "name": "umbriel-dashboard",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 134,
+      "forks_count": 13,
+      "pushed_at": "2021-08-12T18:36:51Z"
+    },
+    {
+      "name": "video-nugget-creator",
+      "description": "Tool to create \"nuggets\" from Youtube videos.",
+      "language": "JavaScript",
+      "stargazers_count": 24,
+      "forks_count": 4,
+      "pushed_at": "2018-06-20T23:51:29Z"
+    },
+    {
+      "name": "video-to-reels",
+      "description": "Automatically edit videos to post on Instagram Reels",
+      "language": "JavaScript",
+      "stargazers_count": 731,
+      "forks_count": 109,
+      "pushed_at": "2022-03-17T22:53:10Z"
+    },
+    {
+      "name": "vitest-decorators",
+      "description": "vitest-decorators",
+      "language": "TypeScript",
+      "stargazers_count": 19,
+      "forks_count": 1,
+      "pushed_at": "2023-04-25T20:32:55Z"
+    },
+    {
+      "name": "VitorValandro",
+      "description": null,
+      "language": null,
+      "stargazers_count": 1,
+      "forks_count": 1,
+      "pushed_at": "2022-01-15T22:50:57Z"
+    },
+    {
+      "name": "weather-agent",
+      "description": "Get weather information of any city.",
+      "language": "TypeScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2025-09-19T13:08:16Z"
+    },
+    {
+      "name": "webcontainers-test",
+      "description": "livedocs",
+      "language": "TypeScript",
+      "stargazers_count": 53,
+      "forks_count": 7,
+      "pushed_at": "2023-02-24T21:00:16Z"
+    },
+    {
+      "name": "website",
+      "description": "Website and documentation for Radix.",
+      "language": null,
+      "stargazers_count": 4,
+      "forks_count": 0,
+      "pushed_at": "2022-11-08T09:55:10Z"
+    },
+    {
+      "name": "wow-weakaura-fixer",
+      "description": "A side-project to fix auras from World of Warcraft",
+      "language": "TypeScript",
+      "stargazers_count": 14,
+      "forks_count": 0,
+      "pushed_at": "2025-06-24T12:57:08Z"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "profile": {
+    "login": "rafaballerini",
+    "avatar_url": "https://avatars.githubusercontent.com/u/54322854?v=4",
+    "name": "Rafaella Ballerini",
+    "bio": "Desenvolvedora de software e criadora de conteúdo de programação e tecnologia!\r\n",
+    "location": "Santa Catarina, Brasil",
+    "created_at": "2019-08-20T15:07:30Z",
+    "followers": 60175,
+    "public_repos": 62
+  },
+  "repos": [
+    {
+      "name": "10PaisesParaTI",
+      "description": null,
+      "language": null,
+      "stargazers_count": 131,
+      "forks_count": 16,
+      "pushed_at": "2021-10-26T20:54:47Z"
+    },
+    {
+      "name": "10ProjetosHTMLeCSS",
+      "description": null,
+      "language": null,
+      "stargazers_count": 1491,
+      "forks_count": 301,
+      "pushed_at": "2022-10-25T19:08:58Z"
+    },
+    {
+      "name": "7DaysOfJavascript",
+      "description": null,
+      "language": null,
+      "stargazers_count": 167,
+      "forks_count": 17,
+      "pushed_at": "2022-01-27T05:12:05Z"
+    },
+    {
+      "name": "AnaliseDaPlaylistDeRock",
+      "description": "Uma associação de como o rock foi se modificando desde a década de 50 até os dias de hoje e como isso pode ser observado na prática nas músicas presentes na minha playlist de rock do Spotify, chamada \"For Those About To Rock\"",
+      "language": "Jupyter Notebook",
+      "stargazers_count": 96,
+      "forks_count": 8,
+      "pushed_at": "2022-09-16T18:03:02Z"
+    },
+    {
+      "name": "APIsNavegadores",
+      "description": "Lista de APIs incríveis de navegadores mencionadas no meu canal do Youtube",
+      "language": null,
+      "stargazers_count": 120,
+      "forks_count": 14,
+      "pushed_at": "2025-02-11T18:29:26Z"
+    },
+    {
+      "name": "AssistentePessoal",
+      "description": "Assistente pessoal virtual desenvolvida com Python 🤖",
+      "language": "Python",
+      "stargazers_count": 430,
+      "forks_count": 117,
+      "pushed_at": "2023-11-12T22:59:08Z"
+    },
+    {
+      "name": "aula-js-1",
+      "description": null,
+      "language": "CSS",
+      "stargazers_count": 29,
+      "forks_count": 5,
+      "pushed_at": "2024-11-19T20:04:40Z"
+    },
+    {
+      "name": "aula-js-2",
+      "description": null,
+      "language": "CSS",
+      "stargazers_count": 18,
+      "forks_count": 4,
+      "pushed_at": "2024-12-04T17:04:09Z"
+    },
+    {
+      "name": "aula-js-3",
+      "description": null,
+      "language": "CSS",
+      "stargazers_count": 18,
+      "forks_count": 2,
+      "pushed_at": "2024-12-05T19:14:31Z"
+    },
+    {
+      "name": "aula-js-4",
+      "description": null,
+      "language": "CSS",
+      "stargazers_count": 16,
+      "forks_count": 2,
+      "pushed_at": "2025-01-15T22:18:18Z"
+    },
+    {
+      "name": "aula-js-5",
+      "description": null,
+      "language": "CSS",
+      "stargazers_count": 19,
+      "forks_count": 2,
+      "pushed_at": "2025-01-15T23:37:40Z"
+    },
+    {
+      "name": "balle-shop",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 6,
+      "forks_count": 3,
+      "pushed_at": "2026-09-29T01:32:26Z"
+    },
+    {
+      "name": "BalleDocs",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 55,
+      "forks_count": 4,
+      "pushed_at": "2022-01-13T10:09:39Z"
+    },
+    {
+      "name": "Certificard",
+      "description": "Certificado com os projetos desenvolvidos na Imersão Dev da Alura",
+      "language": "CSS",
+      "stargazers_count": 95,
+      "forks_count": 68,
+      "pushed_at": "2021-04-05T13:55:32Z"
+    },
+    {
+      "name": "Codefi",
+      "description": "Discord bot for lo-fi music radio",
+      "language": "TypeScript",
+      "stargazers_count": 45,
+      "forks_count": 4,
+      "pushed_at": "2023-01-13T13:50:11Z"
+    },
+    {
+      "name": "CodigosBuscaDeEmpregoN8N",
+      "description": "Compilado dos códigos e comandos usados no video tutorial de n8n onde criamos um robô para buscar vagas no linkedin, filtrar de acordo com nossos requisitos e nos enviar diariamente no telegram, junto com um rascunho de carta de apresentação + link para aplicar para a vaga",
+      "language": null,
+      "stargazers_count": 43,
+      "forks_count": 4,
+      "pushed_at": "2026-08-24T12:58:34Z"
+    },
+    {
+      "name": "ComoUsarNotion",
+      "description": null,
+      "language": null,
+      "stargazers_count": 118,
+      "forks_count": 3,
+      "pushed_at": "2021-12-30T17:34:19Z"
+    },
+    {
+      "name": "ConversorDeMedidas_CapuccinoGelado",
+      "description": null,
+      "language": null,
+      "stargazers_count": 20,
+      "forks_count": 9,
+      "pushed_at": "2021-03-14T21:19:26Z"
+    },
+    {
+      "name": "CountDownTimer",
+      "description": "Uma contagem regressiva pra surpresa que a Alura está preparando ",
+      "language": "JavaScript",
+      "stargazers_count": 45,
+      "forks_count": 0,
+      "pushed_at": "2024-05-09T21:19:54Z"
+    },
+    {
+      "name": "CredenciaisVagasDeEmprego",
+      "description": "Como buscar as credenciais para o projeto no n8n com Hostinger para criar robô que busca automaticamente vagas no LinkedIn, usando Apify, Groq e Telegram",
+      "language": null,
+      "stargazers_count": 32,
+      "forks_count": 6,
+      "pushed_at": "2026-08-31T15:02:36Z"
+    },
+    {
+      "name": "Curso-Alura-Css-parte-2",
+      "description": "Curso da alura sobre css focado em flexbox",
+      "language": null,
+      "stargazers_count": 17,
+      "forks_count": 3,
+      "pushed_at": "2021-06-06T12:38:30Z"
+    },
+    {
+      "name": "default_nginx",
+      "description": "Configuração do arquivo default para NGINX do vídeo sobre APIs em VPS do Youtube",
+      "language": null,
+      "stargazers_count": 40,
+      "forks_count": 4,
+      "pushed_at": "2024-03-06T15:38:28Z"
+    },
+    {
+      "name": "DesenvolvimentoWeb",
+      "description": null,
+      "language": null,
+      "stargazers_count": 278,
+      "forks_count": 30,
+      "pushed_at": "2022-03-16T20:44:19Z"
+    },
+    {
+      "name": "DiscordBot",
+      "description": "Bot for 'Ballerini' server on Discord",
+      "language": "Python",
+      "stargazers_count": 253,
+      "forks_count": 87,
+      "pushed_at": "2024-07-15T19:11:14Z"
+    },
+    {
+      "name": "DominioeHospedagem",
+      "description": "Roteiro do vídeo sobre domínio e hospedagem de sites com a Hostinger",
+      "language": null,
+      "stargazers_count": 65,
+      "forks_count": 9,
+      "pushed_at": "2021-06-07T22:04:25Z"
+    },
+    {
+      "name": "emojis",
+      "description": "Discord Emoji Archive ",
+      "language": null,
+      "stargazers_count": 19,
+      "forks_count": 7,
+      "pushed_at": "2018-12-29T03:54:31Z"
+    },
+    {
+      "name": "EstudosSeriesTemporais",
+      "description": "Um estudo breve de análise de séries temporais com dados de voos, utilizando python",
+      "language": "Jupyter Notebook",
+      "stargazers_count": 42,
+      "forks_count": 5,
+      "pushed_at": "2022-09-23T00:12:22Z"
+    },
+    {
+      "name": "ExemploVideos",
+      "description": "Códigos HTML e CSS utilizados nos videos do meu canal no youtube:",
+      "language": "CSS",
+      "stargazers_count": 60,
+      "forks_count": 13,
+      "pushed_at": "2020-11-23T21:26:37Z"
+    },
+    {
+      "name": "ExerciciosPython",
+      "description": "exercicios do python",
+      "language": "Python",
+      "stargazers_count": 43,
+      "forks_count": 15,
+      "pushed_at": "2020-04-27T18:05:47Z"
+    },
+    {
+      "name": "FlexboxCSS",
+      "description": null,
+      "language": "CSS",
+      "stargazers_count": 48,
+      "forks_count": 7,
+      "pushed_at": "2021-05-19T17:22:18Z"
+    },
+    {
+      "name": "FlexboxParte1",
+      "description": null,
+      "language": "CSS",
+      "stargazers_count": 80,
+      "forks_count": 11,
+      "pushed_at": "2022-04-21T21:52:39Z"
+    },
+    {
+      "name": "FlexboxParte2",
+      "description": null,
+      "language": "CSS",
+      "stargazers_count": 46,
+      "forks_count": 8,
+      "pushed_at": "2022-06-22T19:46:33Z"
+    },
+    {
+      "name": "Formulario",
+      "description": "Página de formulário com HTML e CSS",
+      "language": "HTML",
+      "stargazers_count": 1199,
+      "forks_count": 724,
+      "pushed_at": "2024-08-15T13:57:52Z"
+    },
+    {
+      "name": "GitTutorial",
+      "description": "Tutorial de como usar o Git e Github na prática",
+      "language": null,
+      "stargazers_count": 10585,
+      "forks_count": 3318,
+      "pushed_at": "2024-08-18T18:06:40Z"
+    },
+    {
+      "name": "HomeAutomation",
+      "description": "Domotic system using arduino and PHP",
+      "language": null,
+      "stargazers_count": 12,
+      "forks_count": 2,
+      "pushed_at": "2019-10-31T12:35:25Z"
+    },
+    {
+      "name": "imersaogit",
+      "description": "Projeto de exemplo do git",
+      "language": "HTML",
+      "stargazers_count": 31,
+      "forks_count": 3,
+      "pushed_at": "2021-09-25T22:24:40Z"
+    },
+    {
+      "name": "InglesParaProgramacao",
+      "description": null,
+      "language": null,
+      "stargazers_count": 171,
+      "forks_count": 16,
+      "pushed_at": "2022-02-04T11:37:04Z"
+    },
+    {
+      "name": "lanchonete",
+      "description": "Projeto desenvolvido para o Tech Challenge da Pós Tech em Software Architecture",
+      "language": "JavaScript",
+      "stargazers_count": 27,
+      "forks_count": 6,
+      "pushed_at": "2023-07-05T03:00:57Z"
+    },
+    {
+      "name": "LandingPage",
+      "description": null,
+      "language": "CSS",
+      "stargazers_count": 343,
+      "forks_count": 124,
+      "pushed_at": "2023-08-08T19:41:42Z"
+    },
+    {
+      "name": "meu-site-html",
+      "description": "Projeto desenvolvido no vídeo abaixo, em que ensino tudo sobre HTML do zero para quem deseja iniciar em programação. Nele aprendemos diversas tags e criamos uma página de quiz para programadores!",
+      "language": "HTML",
+      "stargazers_count": 106,
+      "forks_count": 15,
+      "pushed_at": "2024-09-18T22:10:22Z"
+    },
+    {
+      "name": "meu-site-html-css",
+      "description": null,
+      "language": "HTML",
+      "stargazers_count": 66,
+      "forks_count": 8,
+      "pushed_at": "2024-09-30T13:28:39Z"
+    },
+    {
+      "name": "NLW3",
+      "description": "Happy: a mobile/web application for people to find orphanages near their locations, so that they can visit it and make it an especial day for some of the children :)",
+      "language": "TypeScript",
+      "stargazers_count": 19,
+      "forks_count": 0,
+      "pushed_at": "2020-10-18T19:00:56Z"
+    },
+    {
+      "name": "Notion",
+      "description": null,
+      "language": null,
+      "stargazers_count": 66,
+      "forks_count": 5,
+      "pushed_at": "2021-09-14T13:14:16Z"
+    },
+    {
+      "name": "NovoCelular",
+      "description": null,
+      "language": null,
+      "stargazers_count": 26,
+      "forks_count": 3,
+      "pushed_at": "2021-11-23T21:12:57Z"
+    },
+    {
+      "name": "OpenSource",
+      "description": null,
+      "language": null,
+      "stargazers_count": 48,
+      "forks_count": 3,
+      "pushed_at": "2021-11-03T20:24:04Z"
+    },
+    {
+      "name": "PerfilGithub",
+      "description": null,
+      "language": null,
+      "stargazers_count": 709,
+      "forks_count": 1247,
+      "pushed_at": "2022-07-02T02:05:50Z"
+    },
+    {
+      "name": "portfolio-bolt",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 28,
+      "forks_count": 1,
+      "pushed_at": "2024-12-16T13:43:06Z"
+    },
+    {
+      "name": "ProjetoGit",
+      "description": "Projeto em que ensino a utilização do git",
+      "language": null,
+      "stargazers_count": 91,
+      "forks_count": 12,
+      "pushed_at": "2021-05-10T04:35:31Z"
+    },
+    {
+      "name": "ProjetoGodot",
+      "description": null,
+      "language": null,
+      "stargazers_count": 13,
+      "forks_count": 0,
+      "pushed_at": "2020-05-02T18:54:26Z"
+    },
+    {
+      "name": "PurchaseList",
+      "description": "Purchase List using Python",
+      "language": "Python",
+      "stargazers_count": 38,
+      "forks_count": 4,
+      "pushed_at": "2021-09-20T20:20:00Z"
+    },
+    {
+      "name": "QuantoCobrarPorSite",
+      "description": null,
+      "language": null,
+      "stargazers_count": 112,
+      "forks_count": 9,
+      "pushed_at": "2021-09-06T23:35:25Z"
+    },
+    {
+      "name": "rafaballerini",
+      "description": null,
+      "language": null,
+      "stargazers_count": 2699,
+      "forks_count": 18734,
+      "pushed_at": "2026-12-22T18:25:23Z"
+    },
+    {
+      "name": "ReactCards",
+      "description": "An application where you can create reminder notes ",
+      "language": "CSS",
+      "stargazers_count": 27,
+      "forks_count": 8,
+      "pushed_at": "2021-03-29T11:56:06Z"
+    },
+    {
+      "name": "ReactForms",
+      "description": "Forms using React",
+      "language": "JavaScript",
+      "stargazers_count": 28,
+      "forks_count": 3,
+      "pushed_at": "2021-02-14T22:39:31Z"
+    },
+    {
+      "name": "ReactHooks",
+      "description": "Um guia para entender os diferentes Hooks em React!",
+      "language": "JavaScript",
+      "stargazers_count": 354,
+      "forks_count": 75,
+      "pushed_at": "2024-08-13T00:24:22Z"
+    },
+    {
+      "name": "ReactTypescriptCurso",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 55,
+      "forks_count": 14,
+      "pushed_at": "2021-08-31T04:01:01Z"
+    },
+    {
+      "name": "SalesOrderRecord",
+      "description": null,
+      "language": "C#",
+      "stargazers_count": 17,
+      "forks_count": 5,
+      "pushed_at": "2021-02-17T12:36:06Z"
+    },
+    {
+      "name": "Studify",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 107,
+      "forks_count": 20,
+      "pushed_at": "2023-04-08T14:20:03Z"
+    },
+    {
+      "name": "Studify-TCC",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 38,
+      "forks_count": 1,
+      "pushed_at": "2023-09-26T11:16:39Z"
+    },
+    {
+      "name": "Tamagotchi",
+      "description": "Tamagotchi in Python",
+      "language": "Python",
+      "stargazers_count": 143,
+      "forks_count": 26,
+      "pushed_at": "2022-08-11T17:18:40Z"
+    },
+    {
+      "name": "TwitchBot",
+      "description": "Bot for my Twitch Channel with customized commands",
+      "language": "TypeScript",
+      "stargazers_count": 29,
+      "forks_count": 4,
+      "pushed_at": "2021-04-27T20:12:57Z"
+    },
+    {
+      "name": "TwitterSentimentAnalysis",
+      "description": null,
+      "language": "Jupyter Notebook",
+      "stargazers_count": 72,
+      "forks_count": 6,
+      "pushed_at": "2022-06-29T18:06:21Z"
+    }
+  ]
+}
